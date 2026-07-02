@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sapphire — Premium Dining Experience</title>
+  <meta name="description" content="Sapphire Restaurant - Where Culinary Art Meets Elegance. Experience premium dining with handcrafted dishes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <div class="loader-text">
+        <span class="loader-logo">SAPPHIRE</span>
+        <span class="loader-sub">Preparing an exquisite experience...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">SAPPHIRE</a>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#offers" class="nav-link">Offers</a></li>
+        <li><a href="#chefs" class="nav-link">Chefs</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#reservation" class="nav-btn-link">Reserve</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-badge">Est. 2015</span>
+      <h1 class="hero-title">
+        <span class="hero-title-line">Sapphire</span>
+        <span class="hero-title-sub">Fine Dining &amp; Elegance</span>
+      </h1>
+      <p class="hero-desc" id="typingText"></p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary"><span>View Menu</span></a>
+        <a href="#reservation" class="btn btn-outline"><span>Book a Table</span></a>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll Down</span>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">A Tradition of Excellence</h2>
+        <p class="section-desc">Discover the passion behind every plate</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&h=600&fit=crop&auto=format" alt="Sapphire Restaurant Interior" loading="lazy">
+          <div class="about-exp">
+            <span class="exp-num">10+</span>
+            <span class="exp-text">Years of Culinary Excellence</span>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <p class="about-text">Founded in 2015, Sapphire has been at the forefront of modern fine dining. Our chefs craft each dish with precision, using only the finest locally-sourced ingredients to create unforgettable flavor experiences.</p>
+          <p class="about-text">We believe that dining is more than just food — it's an experience that engages all the senses. From the ambiance to the presentation, every detail is meticulously curated.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <i class="fas fa-leaf"></i>
+              <div>
+                <h4>Farm Fresh</h4>
+                <p>Locally sourced organic ingredients</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-award"></i>
+              <div>
+                <h4>Michelin Starred</h4>
+                <p>Award-winning culinary team</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-wine-glass-alt"></i>
+              <div>
+                <h4>Curated Wine List</h4>
+                <p>200+ labels from around the world</p>
+              </div>
+            </div>
+          </div>
+          <a href="#menu" class="btn btn-primary"><span>Explore Our Menu</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Section -->
+  <section class="stats section">
+    <div class="stats-bg"></div>
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <i class="fas fa-smile"></i>
+          <span class="stat-num" data-target="12500">0</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-item reveal">
+          <i class="fas fa-utensils"></i>
+          <span class="stat-num" data-target="45800">0</span>
+          <span class="stat-label">Dishes Served</span>
+        </div>
+        <div class="stat-item reveal">
+          <i class="fas fa-clock"></i>
+          <span class="stat-num" data-target="10">0</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item reveal">
+          <i class="fas fa-trophy"></i>
+          <span class="stat-num" data-target="24">0</span>
+          <span class="stat-label">Awards Won</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Menu Section -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Menu</span>
+        <h2 class="section-title">Crafted Perfection</h2>
+        <p class="section-desc">Explore our carefully curated selection of dishes</p>
+      </div>
+      <div class="menu-filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pizza">Pizza</button>
+        <button class="filter-btn" data-filter="burgers">Burgers</button>
+        <button class="filter-btn" data-filter="pasta">Pasta</button>
+        <button class="filter-btn" data-filter="seafood">Seafood</button>
+        <button class="filter-btn" data-filter="grilled">Grilled</button>
+        <button class="filter-btn" data-filter="salads">Salads</button>
+        <button class="filter-btn" data-filter="desserts">Desserts</button>
+        <button class="filter-btn" data-filter="drinks">Drinks</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <!-- Pizza -->
+        <div class="menu-card reveal" data-category="pizza">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=400&fit=crop&auto=format" alt="Margherita Pizza" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.8</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Margherita Pizza</h3>
+            <p>San Marzano tomatoes, fresh mozzarella, basil</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$14.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" data-category="pizza">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1628840042615-ee846cb0e9c9?w=600&h=400&fit=crop&auto=format" alt="Pepperoni Pizza" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.9</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Pepperoni Feast</h3>
+            <p>Premium pepperoni, mozzarella, herb tomato sauce</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$16.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" data-category="pizza">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1565955555340-86f4b7eb8d89?w=600&h=400&fit=crop&auto=format" alt="Truffle Mushroom Pizza" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.7</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Truffle Mushroom</h3>
+            <p>Wild mushrooms, truffle oil, aged parmesan</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$18.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Burgers -->
+        <div class="menu-card reveal" data-category="burgers">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=400&fit=crop&auto=format" alt="Classic Cheeseburger" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.8</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Classic Cheeseburger</h3>
+            <p>Angus beef, aged cheddar, fresh garden vegetables</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$12.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" data-category="burgers">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1586816001966-69b6d2b455c0?w=600&h=400&fit=crop&auto=format" alt="Smokey BBQ Burger" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.6</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Smokey BBQ Burger</h3>
+            <p>Pulled pork, caramelized onions, smokey BBQ sauce</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$14.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" data-category="burgers">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1550547660-d9690a6d643b?w=600&h=400&fit=crop&auto=format" alt="Double Patty Deluxe" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.9</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Double Patty Deluxe</h3>
+            <p>Two beef patties, crispy bacon, secret sauce</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$16.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pasta -->
+        <div class="menu-card reveal" data-category="pasta">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&h=400&fit=crop&auto=format" alt="Spaghetti Carbonara" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.7</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Spaghetti Carbonara</h3>
+            <p>Guanciale, farm egg yolk, pecorino, black pepper</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$15.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" data-category="pasta">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1645112415996-8cf361e48f4e?w=600&h=400&fit=crop&auto=format" alt="Fettuccine Alfredo" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.6</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Fettuccine Alfredo</h3>
+            <p>Creamy parmesan sauce, fresh fettuccine, parsley</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$13.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" data-category="pasta">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1608756687914-01906620dd39?w=600&h=400&fit=crop&auto=format" alt="Penne Arrabbiata" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.5</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Penne Arrabbiata</h3>
+            <p>Spicy tomato sauce, garlic, fresh chili, basil</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$12.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seafood -->
+        <div class="menu-card reveal" data-category="seafood">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&h=400&fit=crop&auto=format" alt="Grilled Salmon" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.9</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Grilled Atlantic Salmon</h3>
+            <p>Herb-crusted salmon, lemon butter sauce, asparagus</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$24.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" data-category="seafood">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1625949525533-e8b368c6e1e7?w=600&h=400&fit=crop&auto=format" alt="Garlic Butter Shrimp" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.7</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Garlic Butter Shrimp</h3>
+            <p>Jumbo shrimp, garlic butter, white wine reduction</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$19.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grilled -->
+        <div class="menu-card reveal" data-category="grilled">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&h=400&fit=crop&auto=format" alt="Ribeye Steak" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 5.0</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Ribeye Steak</h3>
+            <p>12oz prime ribeye, rosemary, thyme, red wine jus</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$29.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" data-category="grilled">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=600&h=400&fit=crop&auto=format" alt="Lemon Herb Chicken" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.6</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Lemon Herb Chicken</h3>
+            <p>Free-range chicken, citrus herbs, roasted vegetables</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$18.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Salads -->
+        <div class="menu-card reveal" data-category="salads">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1512622793494-4d4d5e03e984?w=600&h=400&fit=crop&auto=format" alt="Caesar Salad" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.5</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Caesar Salad</h3>
+            <p>Romaine, aged parmesan, house croutons, classic dressing</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$11.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" data-category="salads">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&h=400&fit=crop&auto=format" alt="Greek Salad" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.4</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Greek Salad</h3>
+            <p>Feta, olives, cucumber, tomato, red onion vinaigrette</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$10.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-card reveal" data-category="desserts">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&h=400&fit=crop&auto=format" alt="Tiramisu" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.8</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Classic Tiramisu</h3>
+            <p>Coffee-soaked ladyfingers, mascarpone, cocoa dust</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$8.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" data-category="desserts">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1624353369086-c9b0b6370e3b?w=600&h=400&fit=crop&auto=format" alt="Chocolate Lava Cake" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.9</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Chocolate Lava Cake</h3>
+            <p>Warm dark chocolate, molten center, vanilla gelato</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$9.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-card reveal" data-category="drinks">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1621263764928-df4dfe004b50?w=600&h=400&fit=crop&auto=format" alt="Fresh Mint Lemonade" loading="lazy">
+            <div class="menu-overlay">
+              <span class="menu-rating"><i class="fas fa-star"></i> 4.3</span>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Fresh Mint Lemonade</h3>
+            <p>Hand-squeezed lemons, fresh mint, agave sweetness</p>
+            <div class="menu-bottom">
+              <span class="menu-price">$4.99</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Offers Section -->
+  <section class="offers section" id="offers">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Special Offers</span>
+        <h2 class="section-title">Exclusive Deals</h2>
+        <p class="section-desc">Unforgettable dining experiences at exceptional value</p>
+      </div>
+      <div class="offers-grid">
+        <div class="offer-card reveal">
+          <div class="offer-img">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=400&fit=crop&auto=format" alt="Weekend Special" loading="lazy">
+            <div class="offer-badge">-20%</div>
+          </div>
+          <div class="offer-info">
+            <span class="offer-tag">Weekend Special</span>
+            <h3>Family Pizza Night</h3>
+            <p>Any two large pizzas + dessert + drinks</p>
+            <div class="offer-price">
+              <span class="offer-old">$48.97</span>
+              <span class="offer-new">$38.99</span>
+            </div>
+            <a href="#reservation" class="btn btn-primary"><span>Get This Deal</span></a>
+          </div>
+        </div>
+        <div class="offer-card reveal">
+          <div class="offer-img">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=400&fit=crop&auto=format" alt="Lunch Deal" loading="lazy">
+            <div class="offer-badge">-15%</div>
+          </div>
+          <div class="offer-info">
+            <span class="offer-tag">Lunch Special</span>
+            <h3>Business Lunch</h3>
+            <p>Gourmet burger + side + craft beverage</p>
+            <div class="offer-price">
+              <span class="offer-old">$22.98</span>
+              <span class="offer-new">$19.49</span>
+            </div>
+            <a href="#reservation" class="btn btn-primary"><span>Get This Deal</span></a>
+          </div>
+        </div>
+        <div class="offer-card reveal">
+          <div class="offer-img">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&h=400&fit=crop&auto=format" alt="Dessert Special" loading="lazy">
+            <div class="offer-badge">-25%</div>
+          </div>
+          <div class="offer-info">
+            <span class="offer-tag">Sweet Tooth</span>
+            <h3>Dessert Trio</h3>
+            <p>Choose any three desserts + two hot beverages</p>
+            <div class="offer-price">
+              <span class="offer-old">$28.97</span>
+              <span class="offer-new">$21.99</span>
+            </div>
+            <a href="#reservation" class="btn btn-primary"><span>Get This Deal</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Chefs Section -->
+  <section class="chefs section" id="chefs">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Team</span>
+        <h2 class="section-title">Meet Our Chefs</h2>
+        <p class="section-desc">The talented artists behind every masterpiece</p>
+      </div>
+      <div class="chefs-grid">
+        <div class="chef-card reveal">
+          <div class="chef-img">
+            <img src="https://images.unsplash.com/photo-1577210617533-097c1e164d3a?w=400&h=500&fit=crop&auto=format" alt="Chef Marco Rossi" loading="lazy">
+            <div class="chef-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="chef-info">
+            <h3>Marco Rossi</h3>
+            <span class="chef-role">Executive Chef</span>
+            <p>Michelin-starred chef with 20 years of experience in European fine dining.</p>
+          </div>
+        </div>
+        <div class="chef-card reveal">
+          <div class="chef-img">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop&auto=format" alt="Chef Yuki Tanaka" loading="lazy">
+            <div class="chef-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="chef-info">
+            <h3>Yuki Tanaka</h3>
+            <span class="chef-role">Sous Chef</span>
+            <p>Master of fusion cuisine, blending Eastern techniques with Western flavors.</p>
+          </div>
+        </div>
+        <div class="chef-card reveal">
+          <div class="chef-img">
+            <img src="https://images.unsplash.com/photo-1496341020357-80eabd7fb0b5?w=400&h=500&fit=crop&auto=format" alt="Chef Amara Diallo" loading="lazy">
+            <div class="chef-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="chef-info">
+            <h3>Amara Diallo</h3>
+            <span class="chef-role">Pastry Chef</span>
+            <p>Award-winning pastry artist crafting exquisite desserts and baked goods.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Gallery</span>
+        <h2 class="section-title">Visual Stories</h2>
+        <p class="section-desc">A glimpse into the Sapphire experience</p>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item gallery-item-lg">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop&auto=format" alt="Restaurant Ambiance" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Elegant Dining</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&h=600&fit=crop&auto=format" alt="Restaurant Interior" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Modern Interior</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&h=600&fit=crop&auto=format" alt="Fresh Salad" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Fresh Ingredients</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&h=600&fit=crop&auto=format" alt="Grilled Steak" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Premium Cuts</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1559336198-77e6e1c16f9a?w=600&h=600&fit=crop&auto=format" alt="Seafood Platter" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Ocean Fresh</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=600&fit=crop&auto=format" alt="Pizza" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Artisan Pizza</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Modal -->
+  <div class="gallery-modal" id="galleryModal">
+    <button class="modal-close"><i class="fas fa-times"></i></button>
+    <img src="" alt="Gallery Image" class="modal-img">
+  </div>
+
+  <!-- Customer Reviews Section -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">Guest Voices</h2>
+        <p class="section-desc">Hear from our cherished patrons</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">"An absolutely transcendent dining experience. The tasting menu paired with the sommelier's wine selection was nothing short of perfection."</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&auto=format" alt="James Mitchell" loading="lazy">
+            <div>
+              <h4>James Mitchell</h4>
+              <span>Food Critic, Culinary Times</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">"The attention to detail is remarkable. From the amuse-bouche to the petit fours, every element showed incredible craftsmanship."</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&auto=format" alt="Sophia Chen" loading="lazy">
+            <div>
+              <h4>Sophia Chen</h4>
+              <span>Travel & Food Blogger</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">"Sapphire has redefined what fine dining means in this city. The ambiance, the service, and the food — all world-class."</p>
+          <div class="review-author">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&auto=format" alt="David Park" loading="lazy">
+            <div>
+              <h4>David Park</h4>
+              <span>Michelin Inspector (retired)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section class="reservation section" id="reservation">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Reservations</span>
+        <h2 class="section-title">Book Your Experience</h2>
+        <p class="section-desc">Secure your table at Sapphire</p>
+      </div>
+      <div class="reservation-wrapper reveal">
+        <div class="reservation-info">
+          <div class="res-info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Opening Hours</h4>
+              <p>Monday - Friday: 11:30 AM - 10:00 PM</p>
+              <p>Saturday - Sunday: 10:00 AM - 11:00 PM</p>
+            </div>
+          </div>
+          <div class="res-info-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+1 (555) 123-4567</p>
+            </div>
+          </div>
+          <div class="res-info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>reservations@sapphire.com</p>
+            </div>
+          </div>
+          <div class="res-info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Address</h4>
+              <p>245 Bluewater Avenue, Suite 100</p>
+              <p>New York, NY 10012</p>
+            </div>
+          </div>
+        </div>
+        <form class="reservation-form" id="reservationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resName">Your Name</label>
+              <input type="text" id="resName" name="name" placeholder="John Doe" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="resEmail">Email Address</label>
+              <input type="email" id="resEmail" name="email" placeholder="john@example.com" required>
+              <span class="form-error"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resPhone">Phone Number</label>
+              <input type="tel" id="resPhone" name="phone" placeholder="+1 (555) 000-0000" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="resDate">Date</label>
+              <input type="date" id="resDate" name="date" required>
+              <span class="form-error"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resTime">Time</label>
+              <input type="time" id="resTime" name="time" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="resGuests">Number of Guests</label>
+              <select id="resGuests" name="guests" required>
+                <option value="">Select guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8+ Guests</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full"><span>Confirm Reservation</span></button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <span>Reservation confirmed! We look forward to serving you.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-desc">We'd love to hear from you</p>
+      </div>
+      <div class="contact-wrapper reveal">
+        <div class="contact-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00369368400567!3d40.71312837933123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a316f7e3e23%3A0xf5f4f1b7a8a1d9c!2s245%20Bluewater%20Ave%2C%20New%20York%2C%20NY%2010012!5e0!3m2!1sen!2sus!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Visit Us</h4>
+              <p>245 Bluewater Avenue, Suite 100<br>New York, NY 10012</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Call Us</h4>
+              <p>+1 (555) 123-4567</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email Us</h4>
+              <p>info@sapphire.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Opening Hours</h4>
+              <p>Mon-Fri: 11:30 AM - 10:00 PM<br>Sat-Sun: 10:00 AM - 11:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>SAPPHIRE</h3>
+          <p>Where culinary art meets elegance. Experience fine dining reimagined.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-yelp"></i></a>
+            <a href="#"><i class="fab fa-tripadvisor"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#offers">Special Offers</a></li>
+            <li><a href="#chefs">Our Chefs</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>More</h4>
+          <ul>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#reservation">Reservations</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for exclusive offers and new menu announcements.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit"><i class="fas fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sapphire Restaurant. All rights reserved. | Crafted with <i class="fas fa-heart"></i> for fine dining enthusiasts.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
